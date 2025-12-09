@@ -1,0 +1,3 @@
+buraya ne yazmam gerektıgı konusunda hıc bır fıkrım yok 
+....
+1312 
